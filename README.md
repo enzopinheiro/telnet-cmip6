@@ -1,0 +1,4 @@
+# CMIP6-based TelNet 
+- This repository contains TelNet codes described in this [paper](https://doi.org/10.1016/j.atmosres.2025.108463) 
+Codes for the original model can be found here [v1.0.1](https://github.com/enzopinheiro/telnet/) 
+- Contact the corresponding author to request access to the dataset.
